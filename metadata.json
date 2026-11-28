@@ -1,0 +1,6 @@
+{
+  "name": "PneumoVision AI — Human Disease Prediction System",
+  "description": "MCA 3rd Semester Deep Learning project demonstrating CNN-based Pneumonia detection from chest X-ray images for educational purposes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
